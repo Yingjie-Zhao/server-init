@@ -1,3 +1,5 @@
+
+
 # server-init
 
 [中文文档](README.zh-CN.md)
@@ -11,7 +13,7 @@
 - Creates an admin user with your SSH key and passwordless sudo
 - Hardens sshd via drop-in config: key-only login, no root login
 - Enables the firewall with only the SSH port allowed (UFW or firewalld)
-- Installs and enables fail2ban and automatic security updates
+- Installs and enables fail2ban and automatic security updates (except on Arch, where automatic upgrades are intentionally skipped)
 - Optionally creates a swap file
 - Disables root SSH only after the new admin connection is proven to work
 
